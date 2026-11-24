@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>About MailPilot — Independent Outlook Email Search</title>
+  <meta name="description" content="Learn about MailPilot, an independent local-first email search desktop application for Microsoft Outlook, and our troubleshooting resource mission.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mailpilot-website.pages.dev/about">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <meta property="og:title" content="About MailPilot — Independent Outlook Email Search">
+  <meta property="og:description" content="Learn about MailPilot, an independent local-first email search desktop application for Microsoft Outlook, and our troubleshooting resource mission.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mailpilot-website.pages.dev/about">
+  <meta property="og:image" content="https://mailpilot-website.pages.dev/favicon.svg">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About MailPilot — Independent Outlook Email Search">
+  <meta name="twitter:description" content="Learn about MailPilot, an independent local-first email search desktop application for Microsoft Outlook, and our troubleshooting resource mission.">
+  <meta name="twitter:image" content="https://mailpilot-website.pages.dev/favicon.svg">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #14243b;
+      --blue: #2764e7;
+      --blue-hover: #1b4ec2;
+      --muted: #58677c;
+      --bg: #f5f8ff;
+      --border: #e1e7f0;
+      --card-bg: #ffffff;
+      --notice-bg: #fff8e8;
+      --notice-border: #e7a526;
+      --notice-text: #744210;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--navy);
+      line-height: 1.7;
+      background: #fafcff;
+    }
+    a { color: var(--blue); }
+    a:hover { color: var(--blue-hover); }
+    .container { width: min(1080px, 92%); margin: auto; }
+    .content-container { width: min(840px, 92%); margin: auto; }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      background: #ffffff;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .hero {
+      padding: 55px 0 35px;
+      background: linear-gradient(135deg, #edf3ff, #fff);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-tag {
+      font-weight: 700;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.15;
+      margin: 10px 0 14px;
+      letter-spacing: -1px;
+    }
+    .hero-meta {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    main {
+      padding: 40px 0 60px;
+    }
+
+    .about-section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 8px rgba(20, 36, 59, 0.03);
+    }
+    .about-section h2 {
+      font-size: 22px;
+      line-height: 1.3;
+      margin-top: 0;
+      margin-bottom: 16px;
+      color: var(--navy);
+      border-bottom: 1px solid #f0f4fa;
+      padding-bottom: 10px;
+    }
+    .about-section h3 {
+      font-size: 17px;
+      margin: 20px 0 8px;
+      color: var(--navy);
+    }
+    .about-section p {
+      margin: 12px 0;
+    }
+    .about-section ul {
+      padding-left: 24px;
+      margin: 12px 0;
+    }
+    .about-section li {
+      margin-bottom: 8px;
+    }
+
+    .notice-box {
+      background: var(--notice-bg);
+      border-left: 4px solid var(--notice-border);
+      color: var(--notice-text);
+      padding: 18px 22px;
+      border-radius: 6px;
+      margin-bottom: 30px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .notice-box strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 20px 0 10px;
+    }
+    .feature-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .feature-card h4 {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+      color: var(--navy);
+    }
+    .feature-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    footer {
+      padding: 35px 0;
+      background: #f5f7fb;
+      border-top: 1px solid var(--border);
+    }
+    footer strong {
+      font-size: 18px;
+    }
+    footer a {
+      margin-right: 18px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 10px 0;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 25px; }
+      nav { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .nav-links { gap: 14px; }
+      .about-section { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="/">MailPilot</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/outlook-search-not-working">Troubleshooting</a>
+        <a href="/contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="content-container">
+      <div class="hero-tag">About Us</div>
+      <h1>About MailPilot</h1>
+      <p class="hero-meta">Independent desktop email search software and Outlook troubleshooting resources</p>
+      <p class="muted">
+        MailPilot was created to solve everyday search limitations in desktop email workflows with practical diagnostics and fast local search.
+      </p>
+    </div>
+  </div>
+
+  <main>
+    <div class="content-container">
+
+      <div class="notice-box">
+        <strong>Independent Project Philosophy</strong>
+        MailPilot is an independent software project developed by Diptesh Kishor Satnak. We believe in building software that puts privacy, transparency, and practical utility first — without telemetry frameworks, advertising trackers, or cloud dependency.
+      </div>
+
+      <!-- 1. What is MailPilot? -->
+      <section class="about-section" id="what-is-mailpilot">
+        <h2>1. What is MailPilot?</h2>
+        <p>
+          MailPilot is a local-first email productivity and search application built specifically for Windows users managing Microsoft Outlook mailboxes. Many professionals, administrators, and daily email users encounter situations where desktop Outlook search slows down, stops indexing new messages, or fails to find historical emails.
+        </p>
+        <p>
+          MailPilot addresses these challenges by maintaining an independent local SQLite search index directly on your machine. Rather than relying entirely on Windows Search indexing service or remote server-side queries, MailPilot enables rapid keyword lookups, sender filtering, and message discovery right from your desktop.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Local-First Architecture</h4>
+            <p>All message indexing, text parsing, and search queries execute locally on your device. No email bodies, subjects, or search queries are sent to external servers.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Independent Indexing</h4>
+            <p>Maintains a standalone SQLite database at <code>%LocalAppData%\MailPilot\MailPilot.db</code>, insulating your search capability from Windows Search corruption.</p>
+          </div>
+          <div class="feature-card">
+            <h4>No Advertising or Telemetry</h4>
+            <p>The desktop application contains zero tracking SDKs, user telemetry, or third-party ads. Your data remains strictly on your personal computer.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Purpose of This Website -->
+      <section class="about-section" id="website-mission">
+        <h2>2. Our Mission and Website Purpose</h2>
+        <p>
+          In addition to software development, this website serves as a dedicated knowledge base for resolving Microsoft Outlook search, indexing, and mailbox synchronisation problems.
+        </p>
+        <p>
+          Finding specific emails should not require hours of troubleshooting. We publish detailed, hands-on diagnostic guides to help users understand why Outlook search fails and how to resolve it safely:
+        </p>
+        <ul>
+          <li><strong>Systematic Diagnostics:</strong> Clear identification of differences between Outlook Classic (desktop Win32) and New Outlook for Windows (web-based architecture).</li>
+          <li><strong>Indexing Solutions:</strong> Step-by-step procedures for Windows Search catalog rebuilding, service restarts, and Indexing Options configuration.</li>
+          <li><strong>Mailbox Synchronization:</strong> Guidance on adjusting Cached Exchange Mode sync sliders, locating local PST archives, and managing offline storage.</li>
+          <li><strong>Data Safety:</strong> Emphasizing safe backup procedures before users attempt registry edits, profile rebuilds, or complex system resets.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Independence and Trademark Disclaimer -->
+      <section class="about-section" id="independence">
+        <h2>3. Independence &amp; Trademark Clarity</h2>
+        <p>
+          We are committed to clear, transparent, and honest communication:
+        </p>
+        <ul>
+          <li><strong>Independent Origin:</strong> MailPilot is an independent software tool created and maintained by Diptesh Kishor Satnak. We do not make false corporate claims, invent advisory boards, or display fictitious accolades.</li>
+          <li><strong>Microsoft Disclaimer:</strong> Microsoft, Microsoft Outlook, Windows, and Microsoft 365 are registered trademarks of Microsoft Corporation. MailPilot and this website are completely independent and are not affiliated with, endorsed by, sponsored by, or associated with Microsoft Corporation in any way.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Availability & Support -->
+      <section class="about-section" id="availability">
+        <h2>4. Availability &amp; Getting in Touch</h2>
+        <p>
+          The MailPilot desktop application is distributed through the official <a href="https://apps.microsoft.com/detail/9NQJ7DNG3503" target="_blank" rel="noopener noreferrer">Microsoft Store</a> for Windows 10 and Windows 11, ensuring verified installation packages and standard Windows security compliance.
+        </p>
+        <p>
+          We welcome feedback, questions, bug reports, and suggestions from our users. You can reach our support team directly at <a href="mailto:support.mailpilot@gmail.com">support.mailpilot@gmail.com</a> or visit our <a href="/contact">Contact Page</a> for guidance on submitting inquiries.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>MailPilot</strong>
+      <p class="muted">Email search and productivity software for Windows.</p>
+      <div style="margin: 12px 0;">
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/outlook-search-not-working">Outlook Search Guide</a>
+        <a href="/outlook-indexing-stuck">Indexing Troubleshooting</a>
+        <a href="/outlook-search-not-finding-old-emails">Finding Old Emails</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/contact">Contact Us</a>
+      </div>
+      <p class="muted">
+        Outlook is a Microsoft product. This website is not affiliated with or endorsed by Microsoft.
+      </p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f69d8ce2fc0c42119f9bbfa4b33ce8a6"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>
