@@ -73,6 +73,7 @@
       display: flex;
       align-items: center;
       gap: 20px;
+      flex-wrap: wrap;
     }
     .nav-links a {
       text-decoration: none;
@@ -81,6 +82,16 @@
     }
     .nav-links a:hover {
       color: var(--blue);
+    }
+    .nav-links a[aria-current="page"] {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    a:focus-visible {
+      outline: 3px solid #80bfff;
+      outline-offset: 3px;
+      border-radius: 3px;
     }
 
     .hero {
@@ -218,12 +229,12 @@
 </head>
 <body>
   <header>
-    <nav class="container">
+    <nav class="container" aria-label="Main navigation">
       <a class="brand" href="/">MailPilot</a>
       <div class="nav-links">
         <a href="/">Home</a>
+        <a href="/outlook-search-not-working">Outlook Search Help</a>
         <a href="/about">About</a>
-        <a href="/outlook-search-not-working">Troubleshooting</a>
         <a href="/contact">Contact</a>
       </div>
     </nav>
@@ -428,6 +439,7 @@
         </p>
         <div class="contact-card">
           <p><strong>Email:</strong> <a href="mailto:support.mailpilot@gmail.com">support.mailpilot@gmail.com</a></p>
+          <p><strong>Contact Page:</strong> <a href="/contact">Contact MailPilot Support</a></p>
           <p><strong>Website:</strong> <a href="https://mailpilot-website.pages.dev/">https://mailpilot-website.pages.dev/</a></p>
         </div>
       </section>

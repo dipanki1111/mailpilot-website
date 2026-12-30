@@ -97,13 +97,38 @@
       max-width: 900px;
       margin: 0 auto;
     }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 18px;
+    }
     .brand-link {
       display: inline-block;
       color: var(--navy);
       font-weight: 800;
       font-size: 22px;
       text-decoration: none;
-      margin-bottom: 16px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+    a:focus-visible {
+      outline: 3px solid #80bfff;
+      outline-offset: 3px;
+      border-radius: 3px;
     }
     .breadcrumb {
       font-size: 14px;
@@ -221,6 +246,8 @@
     footer a:hover { text-decoration: underline; }
     @media (max-width: 600px) {
       header { padding: 22px 18px; }
+      .top-nav { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .nav-links { gap: 14px; }
       nav.toc, section { padding: 20px 18px; }
       h2 { font-size: 21px; }
     }
@@ -229,11 +256,19 @@
 <body>
   <header>
     <div class="header-inner">
-      <a class="brand-link" href="/">MailPilot</a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="brand-link" href="/">MailPilot</a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/outlook-search-not-working">Outlook Search Help</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+        </div>
+      </nav>
       <div class="breadcrumb">
         <a href="/">Home</a> &rsaquo;
         <a href="/outlook-search-not-working">Outlook Search Help</a> &rsaquo;
-        <span>Finding Old Emails</span>
+        <span aria-current="page">Finding Old Emails</span>
       </div>
       <h1>Outlook Search Not Finding Old Emails? Causes and Fixes</h1>
       <p>
@@ -510,6 +545,9 @@
           <a class="button secondary" href="/" style="margin-left: 10px;">
             Learn More on Homepage
           </a>
+        </p>
+        <p style="margin-top: 12px; font-size: 14px;">
+          Learn more <a href="/about">about MailPilot</a> or reach out via our <a href="/contact">Contact page</a>.
         </p>
       </div>
     </section>

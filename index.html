@@ -71,7 +71,24 @@
       gap: 20px;
     }
     .brand { font-size: 25px; font-weight: 800; color: var(--navy); }
-    nav a { text-decoration: none; font-weight: 600; }
+    nav a { text-decoration: none; font-weight: 600; color: var(--navy); }
+    nav a:hover { color: var(--blue); }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a[aria-current="page"] {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    a:focus-visible {
+      outline: 3px solid #80bfff;
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
     .hero {
       padding: 85px 0;
       background: linear-gradient(135deg, #edf3ff, #fff);
@@ -129,17 +146,19 @@
     footer a { margin-right: 16px; }
     @media (max-width: 600px) {
       .hero { padding: 55px 0; }
-      nav { align-items: flex-start; flex-direction: column; }
+      nav { align-items: flex-start; flex-direction: column; gap: 12px; }
+      .nav-links { gap: 14px; }
     }
   </style>
 </head>
 <body>
   <header>
-    <nav class="container">
+    <nav class="container" aria-label="Main navigation">
       <a class="brand" href="/">MailPilot</a>
-      <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
+      <div class="nav-links">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/outlook-search-not-working">Outlook Search Help</a>
         <a href="/about">About</a>
-        <a href="#troubleshooting">Outlook Search Help</a>
         <a href="/contact">Contact</a>
       </div>
     </nav>
@@ -224,7 +243,7 @@
 
         <p class="muted">
           Product capabilities and compatibility must be confirmed against
-          the current MailPilot release.
+          the current MailPilot release. Read more <a href="/about">about MailPilot's local-first architecture</a> or reach out via our <a href="/contact">Contact page</a>.
         </p>
 
         
